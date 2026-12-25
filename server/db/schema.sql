@@ -12,6 +12,6 @@ CREATE TABLE IF NOT EXISTS readings (
   date    DATE NOT NULL,
   slot    VARCHAR(20) NOT NULL
           CHECK (slot IN ('fasting', 'after_breakfast', 'after_lunch', 'after_dinner')),
-  value   INTEGER NOT NULL CHECK (value > 0),
+  value   INTEGER NOT NULL CHECK (value BETWEEN 40 AND 600),
   UNIQUE (user_id, date, slot)
 );
