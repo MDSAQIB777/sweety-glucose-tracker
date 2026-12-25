@@ -9,6 +9,9 @@ app.use(express.json());
 
 app.get("/health", (req, res) => res.status(200).json({ status: "ok" }));
 app.use("/api/auth", require("./routes/auth"));
+app.use("/api/readings", require("./routes/readings"));
+
+
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, async () => {
   console.log(`Server running on port ${PORT}`);
