@@ -11,6 +11,7 @@ git clone https://github.com/MDSAQIB777/sweety-glucose-tracker.git
 cd sweety-glucose-tracker
 psql -U postgres -c "CREATE DATABASE glucose_tracker;"
 psql -U postgres -d glucose_tracker -f server/db/schema.sql
+No psql on PATH? Create the database in pgAdmin and run server/db/schema.sql in the Query Tool.
 ```
 Copy `.env.example` to `.env` in the project root and fill in the values.
 
